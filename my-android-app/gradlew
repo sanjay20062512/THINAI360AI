@@ -1,0 +1,8 @@
+#!/usr/bin/env sh
+set -e
+
+# Determine the directory of this script
+DIR="$(cd "$(dirname "$0")/gradle" && pwd)"
+
+# Execute the Gradle wrapper
+exec "$DIR/wrapper/gradle-wrapper.jar" "$@"

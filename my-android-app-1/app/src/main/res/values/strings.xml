@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">My Android App</string>
+    <string name="welcome_message">Welcome to My Android App!</string>
+    <string name="button_text">Click Me</string>
+    <string name="description">This is a sample application to demonstrate Android development.</string>
+</resources>
